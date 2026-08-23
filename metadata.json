@@ -1,0 +1,8 @@
+{
+  "name": "Jeden Problem na Dziś z Ograniczeniami",
+  "description": "Minimalistyczna aplikacja do wyznaczania i śledzenia jednego najważniejszego problemu na dany dzień.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
